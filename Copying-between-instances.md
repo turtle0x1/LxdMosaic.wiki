@@ -10,4 +10,4 @@ This command adds the `Host 2` as a remote
 
 ## Online Container Migration
 
-Online migration is currently very flimsy the LXD_Manager application will return success even if it didn't, you need to install criu and prehaps other dependencies. A further wright up to follow!
+Online migration is currently very flimsy (in this application) the LXD_Manager application may return success even if it didn't, you need to install criu and perhaps other dependencies. A further wright up to follow!
