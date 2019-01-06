@@ -5,7 +5,7 @@ This command adds the `Host 2` as a remote
 
 `lxc add remote host2 IP_ADDRESS_OF_HOST`
 
-
+ - Dont forget to check your firewall rules 
 
 ## Online Container Migration
 
