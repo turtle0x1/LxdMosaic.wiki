@@ -3,7 +3,7 @@ To be able to copy a container between to hosts you need to ssh onto the host yo
 
 This command adds the `Host 2` as a remote
 
-`lxc add remote host2 IP_ADDRESS_OF_HOST`
+`lxc remote add host2 IP_ADDRESS_OF_HOST`
 
  - Dont forget to check your firewall rules 
  - I have opened an issue on LXD to see if the remotes can be managed through the API so we can handle this for you, but there is no guarantee it will be accepted
